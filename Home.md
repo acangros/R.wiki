@@ -1,9 +1,9 @@
 Welcome to the R wiki!
 
-###[Bàsics](https://github.com/acangros/R/wiki/basics)
-###[Operacions](https://github.com/acangros/R/wiki/operacions)
-###[Gràfics](https://github.com/acangros/R/wiki/grafics)
-###[Mapes](https://github.com/acangros/R/wiki/mapes)
+###[1. Bàsics](https://github.com/acangros/R/wiki/basics)
+###[2. Operacions](https://github.com/acangros/R/wiki/operacions)
+###[3. Gràfics](https://github.com/acangros/R/wiki/grafics)
+###[4. Mapes](https://github.com/acangros/R/wiki/mapes)
 
 <br>
 <br>
