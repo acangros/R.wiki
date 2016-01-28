@@ -5,6 +5,7 @@ Marker: circelmarker (el marcador va per PX i s’autoescala amb el zoom)
 	Circle (el marcador va per metres i no s’escala amb el zoom)
 Te moltes extensiosn, per tant se li esperara molta vida utikl
 ExempleS: https://rstudio.github.io/leaflet/
+
 Altres
 API de Google: per transformar direccions a lat / long. 5000 de free x da
 GGPLOT > mapes facils
