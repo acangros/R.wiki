@@ -5,7 +5,7 @@ Welcome to the R wiki!
 ###[Gràfics](https://github.com/acangros/R/wiki/grafics)
 ###[Mapes](https://github.com/acangros/R/wiki/mapes)
 
-</br>
-</br>
-</br>
+<br>
+<br>
+<br>
 ###[Pendents](https://github.com/acangros/R/wiki/pendents)
