@@ -1,5 +1,11 @@
 etiquetes: pendent, 00
 
+Parece que github pages ya funciona correctamente. El enlace de la presentación es la siguiente:
+http://lluisramon.github.io/RStudio-Server-AWS/Presentacion.html#1
+
+Si quereis ver el rmarkdown de como la he generado teneis el repositorio de github en el siguiente enlace:
+https://github.com/LluisRamon/RStudio-Server-AWS
+
 Meet UP – 27gen.2016 - https://github.com/fdelaunay/leaflettutoRial
 
 Enlloc de popup > mouseover
