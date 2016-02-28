@@ -1,1 +1,1 @@
-[Leaflet](https://github.com/acangros/R/wiki/markdown)
+[Markdown](https://github.com/acangros/R/wiki/markdown)
