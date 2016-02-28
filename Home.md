@@ -4,6 +4,7 @@ Welcome to the R wiki!
 ###[2. Operacions](https://github.com/acangros/R/wiki/operacions)
 ###[3. Gràfics](https://github.com/acangros/R/wiki/grafics)
 ###[4. Mapes](https://github.com/acangros/R/wiki/mapes)
+###[5. Altres Packages](https://github.com/acangros/R/wiki/packages)
 
 <br>
 <br>
